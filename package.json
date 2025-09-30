@@ -1,0 +1,31 @@
+{
+  "name": "luneras",
+  "displayName": "luneras",
+  "description": "tema para luneranos",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.104.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Lunera Casca",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Lunera Casca-color-theme.json"
+      }
+    ]
+  },
+  "icon": "icons/codigo_ds.png",
+  "author": {
+    "name": "Luis Armijos",
+    "email": "luis.d.armijos.r@unl.edu.ec"
+  },
+  "repository": {
+    "url": "https://github.com/DaviYelan/extension_vs_davo.git",
+    "type": "git"
+  },
+  "publisher": "codigo_davo"
+}
